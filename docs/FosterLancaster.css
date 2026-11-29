@@ -40,7 +40,7 @@ header {
   z-index: 3;
   overflow: visible;
   display: flex;
-  justify-content: center;
+  justify-content: right;
   align-items: center;
 }
 .headername {
@@ -49,21 +49,22 @@ header {
   font-size: 2em;
   font-family: 'futura';
   overflow: visible;
-  color: transparent;
+  color: #aa5b00;
   -webkit-text-stroke: .02em #ffffff;
-  filter:drop-shadow(0 0 5px #000000)
+  filter:drop-shadow(0 0 2px #000000);
+  margin-right: .5em;
 }
 .Capital {
   opacity: 0;
   display: inline-block;
   transform-origin: center;
-  animation: Showup 2s ease-in-out forwards;
+  animation: NameFlip 2s ease-in-out forwards;
 }
 .Lowercase {
   opacity: 0;
   display: inline-block;
   transform-origin: center;
-  animation: Showup 2s ease-in-out 2s forwards;
+  animation: NameAppear 1s ease-in-out 2s forwards;
 }
 :focus {
   outline: none;
@@ -121,7 +122,7 @@ select {
   opacity: 1;
 }
 
-@keyframes Showup {
+@keyframes NameFlip {
   0% {
     opacity: 0;
     transform: translateY(0px) rotate(0deg);
@@ -137,6 +138,15 @@ select {
   100% {
     opacity: 1;
     transform: translateY(0px) rotate(-360deg);
+  }
+}
+
+@keyframes NameAppear {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
   }
 }
 

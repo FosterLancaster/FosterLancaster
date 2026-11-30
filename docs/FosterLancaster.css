@@ -30,12 +30,15 @@ body {
   font-family: 'FR';
   src: url('raidercrusader.ttf') format('truetype');
 }
+@font-face {
+  font-family: 'FLName';
+  src: url('GatsbyFL.ttf') format('truetype');
+}
 header {
   top: 0;
   left: 0;
   position: fixed;
   width: 100%;
-  min-height: 50px;
   height: 7dvh;
   z-index: 3;
   overflow: visible;
@@ -46,11 +49,11 @@ header {
 .headername {
   width: auto;
   height: auto;
-  font-size: 2em;
-  font-family: 'futura';
+  font-size: 7dvh;
+  font-family: 'FLName';
   overflow: visible;
   color: #aa5b00;
-  -webkit-text-stroke: .02em #ffffff;
+  -webkit-text-stroke: .07dvh #ffffff;
   filter:drop-shadow(0 0 2px #000000);
   margin-right: .5em;
 }

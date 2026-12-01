@@ -25,6 +25,10 @@ body {
   overflow-x: hidden;
   color: #ffffff;
   background-color: #c9c9c9;
+  background-image: url('images/Background.jpeg');
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
 }
 @font-face {
   font-family: 'FR';
@@ -52,9 +56,10 @@ header {
   font-size: 7dvh;
   font-family: 'FLName';
   overflow: visible;
-  color: #aa5b00;
+  color: #000000;
   -webkit-text-stroke: .07dvh #ffffff;
-  filter:drop-shadow(0 0 2px #000000);
+  background-color: rgba(0, 0, 0, .5);
+  padding: 0 2vh;
   margin-right: .5em;
 }
 .Capital {

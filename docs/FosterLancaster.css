@@ -60,7 +60,6 @@ header {
   -webkit-text-stroke: .07dvh #ffffff;
   background-color: rgba(0, 0, 0, .5);
   padding: 0 2vh;
-  margin-right: .5em;
 }
 .Capital {
   opacity: 0;
@@ -141,7 +140,7 @@ select {
   }
   75% {
     opacity: 1;
-    transform: translateY(-.5em) rotate(-360deg);
+    transform: translateY(-4vh) rotate(-360deg);
   }
   100% {
     opacity: 1;

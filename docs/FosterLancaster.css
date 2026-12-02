@@ -54,7 +54,7 @@ header {
   overflow: visible;
   color: #000000;
   -webkit-text-stroke: .07dvh #ffffff;
-  background-color: rgba(0, 0, 0, .7);
+  background-color: rgba(0, 0, 0, .5);
   padding: 0 2vh;
 }
 .Capital {
@@ -150,35 +150,5 @@ select {
   }
   100% {
     opacity: 1;
-  }
-}
-
-@keyframes Visuals {
-  0% {
-    background-image: url("images/Slide1.jpg");
-  }
-  24% {
-    background-image: url("images/Slide1.jpg");
-  }
-  25% {
-    background-image: url("images/Slide2.jpg");
-  }
-  49% {
-    background-image: url("images/Slide2.jpg");
-  }
-  50% {
-    background-image: url("images/Slide3.jpg");
-  }
-  74% {
-    background-image: url("images/Slide3.jpg");
-  }
-  75% {
-    background-image: url("images/Slide4.jpg");
-  }
-  99% {
-    background-image: url("images/Slide4.jpg");
-  }
-  100% {
-    background-image: url("images/Slide1.jpg");
   }
 }

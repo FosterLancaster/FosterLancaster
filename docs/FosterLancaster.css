@@ -52,9 +52,8 @@ header {
   font-size: 7dvh;
   font-family: 'FLName';
   overflow: visible;
-  color: #000000;
-  -webkit-text-stroke: .07dvh #ffff00;
-  background-color: rgba(0, 0, 0, .8);
+  color: #ffff00;
+  background-color: rgba(0, 0, 0, .7);
   padding: 0 3vw;
   border-top-left-radius: 40px;
   border-bottom-right-radius: 40px;
@@ -151,6 +150,6 @@ select {
     opacity: 0;
   }
   100% {
-    opacity: .5;
+    opacity: .4;
   }
 }

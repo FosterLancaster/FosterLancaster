@@ -53,21 +53,23 @@ header {
   font-family: 'FLName';
   overflow: visible;
   color: #000000;
-  -webkit-text-stroke: .07dvh #ffffff;
-  background-color: rgba(0, 0, 0, .5);
-  padding: 0 2vh;
+  -webkit-text-stroke: .07dvh #ffff00;
+  background-color: rgba(0, 0, 0, .8);
+  padding: 0 3vw;
+  border-top-left-radius: 40px;
+  border-bottom-right-radius: 40px;
 }
 .Capital {
   opacity: 0;
   display: inline-block;
   transform-origin: center;
-  animation: NameFlip 2s ease-in-out forwards;
+  animation: NameFlip 2s ease-in-out 1s forwards;
 }
 .Lowercase {
   opacity: 0;
   display: inline-block;
   transform-origin: center;
-  animation: NameAppear 1s ease-in-out 2s forwards;
+  animation: NameAppear 1s ease-in-out 3s forwards;
 }
 :focus {
   outline: none;
@@ -149,6 +151,6 @@ select {
     opacity: 0;
   }
   100% {
-    opacity: 1;
+    opacity: .5;
   }
 }

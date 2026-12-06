@@ -98,13 +98,14 @@ footer {
 }
 .FooterLink {
  height: auto;
- width: 5vw;
- min-width: 50px;
+ width: 7vw;
+ min-width: 60px;
  margin: 1vw;
  font-style: italic;
  transition-duration: .2s;
  border-radius: 50%;
  border: solid 1px #000000;
+ background-color: #ffffff;
 }
 .FooterLink:hover {
   filter: invert(1);

@@ -52,7 +52,7 @@ header {
   overflow: visible;
   color: #8d8d8d;
   background-color: rgba(0, 0, 0, .8);
-  padding: 0 3vw;
+  padding: 0 2.5vh;
   border-top-left-radius: 20px;
   border-bottom-right-radius: 20px;
 }

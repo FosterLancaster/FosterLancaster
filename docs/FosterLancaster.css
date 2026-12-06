@@ -52,11 +52,11 @@ header {
   font-size: 7dvh;
   font-family: 'FLName';
   overflow: visible;
-  color: #ffff00;
+  color: #de732b;
   background-color: rgba(0, 0, 0, .7);
   padding: 0 3vw;
-  border-top-left-radius: 40px;
-  border-bottom-right-radius: 40px;
+  border-top-left-radius: 20px;
+  border-bottom-right-radius: 20px;
 }
 .Capital {
   opacity: 0;

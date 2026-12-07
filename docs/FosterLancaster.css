@@ -30,10 +30,6 @@ body {
   font-family: 'FR';
   src: url('Arcade.ttf') format('truetype');
 }
-@font-face {
-  font-family: 'FName';
-  src: url('OldEnglish.ttf') format('truetype');
-}
 header {
   top: 0;
   left: 0;
@@ -44,33 +40,11 @@ header {
   display: flex;
   justify-content: right;
 }
-.headername {
-  width: auto;
-  height: calc(7dvh - 2px);
-  line-height: 6.5dvh;
-  border: solid 1px #8d8d8d;
-  font-size: calc(.5em + 2vh);
+.Name {
   font-family: 'Times New Roman';
-  overflow: visible;
-  color: #8d8d8d;
-  background-color: rgba(0, 0, 0, .8);
-  padding: 0 2.5vh;
-  border-top-left-radius: 20px;
-  border-bottom-right-radius: 20px;
-}
-.Capital {
-  font-family: 'FName';
-  opacity: 0;
-  display: inline-block;
-  transform-origin: center;
-  animation: NameFlip 2s ease-in-out 1s forwards;
-}
-.Lowercase {
-  font-family: 'Times New Roman';
-  opacity: 0;
-  display: inline-block;
-  transform-origin: center;
-  animation: NameAppear 1s ease-in-out 3s forwards;
+  width: 100%;
+  font-size: 25vw;
+  text-align: center;
 }
 :focus {
   outline: none;
@@ -127,32 +101,4 @@ select {
   overflow: hidden;
   z-index: -1;
   opacity: 1;
-}
-
-@keyframes NameFlip {
-  0% {
-    opacity: 0;
-    transform: translateY(0px) rotate(0deg);
-  }
-  50% {
-    opacity: 1;
-    transform: translateY(0px) rotate(0deg);
-  }
-  75% {
-    opacity: 1;
-    transform: translateY(-4vh) rotate(-360deg);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0px) rotate(-360deg);
-  }
-}
-
-@keyframes NameAppear {
-  0% {
-    opacity: 0;
-  }
-  100% {
-    opacity: .6;
-  }
 }

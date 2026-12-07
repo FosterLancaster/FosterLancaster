@@ -47,7 +47,7 @@ header {
 .headername {
   width: auto;
   height: calc(7dvh - 2px);
-  line-height: 6dvh;
+  line-height: 6.5dvh;
   border: solid 1px #8d8d8d;
   font-size: calc(.5em + 2vh);
   font-family: 'Times New Roman';

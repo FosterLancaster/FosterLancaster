@@ -36,15 +36,16 @@ header {
   position: fixed;
   width: 100%;
   z-index: 3;
-  overflow: visible;
-  display: flex;
-  justify-content: right;
 }
 .Name {
   font-family: 'Times New Roman';
   width: 100%;
   font-size: 25vw;
   text-align: center;
+  color: #ddddb9;
+}
+.Name:hover {
+  text-decoration: underline;
 }
 :focus {
   outline: none;

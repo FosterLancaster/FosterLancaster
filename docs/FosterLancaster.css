@@ -43,6 +43,7 @@ header {
   font-size: 25vw;
   text-align: center;
   color: #ddddb9;
+  position: relative;
 }
 .Name:hover {
   text-decoration: underline;

@@ -85,8 +85,8 @@ footer {
 }
 .FooterLink {
  height: auto;
- width: 10vw;
- margin: .5vw;
+ width: calc(11vw - 2.5px);
+ margin: 1px;
  font-style: italic;
  transition-duration: .2s;
  border-radius: 50%;

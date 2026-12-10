@@ -71,8 +71,7 @@ font-size: 25px;
 line-height: auto;
 }
 footer {
-  width: calc(100% - 20px);
-  padding: 10px;
+  width: 100%;
   height: auto;
   position: relative;
   background-color: transparent;
@@ -85,7 +84,8 @@ footer {
 }
 .FooterLink {
  height: auto;
- width: calc(10vw - 2.5px);
+ width: 11vw;
+ margin: .2vw;
  font-style: italic;
  transition-duration: .2s;
  border-radius: 50%;

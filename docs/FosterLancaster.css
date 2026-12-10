@@ -85,7 +85,7 @@ footer {
 .FooterLink {
  height: auto;
  width: calc(10vw - 2px);
- margin: .2vw;
+ margin: .5vw;
  font-style: italic;
  transition-duration: .2s;
  border-radius: 50%;
@@ -109,9 +109,15 @@ select {
   z-index: -1;
   opacity: 1;
 }
-
 @keyframes Intro {
   0% { opacity: 1; display: flex; }
   90% { opacity: 0; display: flex; }
   100% { opacity: 0; display: none; } 
+}
+
+@media screen and (orientation: portrait)
+{
+.FooterLink {
+  width: 20vw;
+}
 }

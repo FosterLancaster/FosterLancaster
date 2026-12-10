@@ -26,6 +26,19 @@ body {
   color: #ffffff;
   background-color: #c9c9c9;
 }
+.bodybackground {
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  width: 100vw;
+  height: 100dvh;
+  background-image: url('images/Background.jpeg');
+  background-size: cover;
+  background-position: center center;
+  background-attachment: scroll;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
 @font-face {
   font-family: 'FR';
   src: url('Arcade.ttf') format('truetype');
@@ -113,6 +126,12 @@ select {
   0% { opacity: 1; display: flex; }
   90% { opacity: 0; display: flex; }
   100% { opacity: 0; display: none; } 
+}
+
+@media screen and (orientation: landscape) and (max-height: 50vw) {
+.bodybackground {
+  background-position: top center;
+}
 }
 
 @media screen and (orientation: portrait)

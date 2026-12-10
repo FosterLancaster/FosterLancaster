@@ -42,76 +42,7 @@
   background-repeat: no-repeat;
   z-index: -1;
 }
-.NameWrapper {
-  position: relative;
-  display: inline-block;
-}
-.Name {
-  position: relative;
-  z-index: 1;
-}
-.upeffect {
-  opacity: .7;
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  width: 100%;
-  height: 100%;
-  z-index: 2;
-  pointer-events: none;
-  animation: color 3s linear infinite;
-}
-.up {
-  position: absolute;
-  width: 40%;
-  height: 40%;
-  background: url('images/Star.png') center/contain no-repeat;
-  opacity: 0;
-  animation: floatup 1s infinite linear;
-  background-color: transparent;
-}
-/* 4 locations */
-.up1 { left: 0%;  bottom: 0%;  animation-delay: .25s; }
-.up2 { left: 40%; bottom: 0%;  animation-delay: .5s; }
-.up3 { left: 20%; bottom: 0%;  animation-delay: .75s; }
-.up4 { left: 60%; bottom: 0%;  animation-delay: 1s; }
 
-.VideoPlay {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 10%;
-    height: auto;
-    z-index: 1;
-    transition-duration: .5s;
-}
-.VideoPlay:hover {
-  width: 15%;
-  opacity: .8;
-}
-
-@keyframes color {
-  0% { filter: hue-rotate(0deg);}
-  100% { filter: hue-rotate(360deg);}
-}
-
-@keyframes floatup {
-  0% {
-    opacity: 0;
-    transform: translateY(30%) scale(.6);
-  }
-  15% {
-    opacity: 1;
-  }
-  75% {
-    opacity: 1;
-  }
-  100% {
-    opacity: 0;
-    transform: translateY(-200%) scale(1);
-  }
-}
 @media screen and (orientation: landscape) and (max-height: 50vw) {
 .bodybackground {
   background-position: top center;
@@ -121,46 +52,35 @@
 </head>
 <body>  
 
+<div class="Name">Foster Lancaster</div>
 <div class="bodybackground"></div>
 
 <iframe src="https://fosterlancaster.github.io/fostmp3s" style="width: 100%; height: 100%; border-top-left-radius: 20px; border-bottom-right-radius: 20px; min-width: 210px; min-height: 280px; max-width: 100%; max-height: 100%; border: none; display: block; background-image: radial-gradient(transparent 40%, rgba(0, 0, 0, .5));" class="fostmp3s"></iframe>
-
-<a href="https://vimeo.com/1253922771" target="_blank"
-   style="position: relative; display: block;">
-
-  <img src="images/YouWin.png"
-       style="width: 100%; height: auto; display: block;">
-
-  <img class="VideoPlay" src="images/videoplaybutton.png">
-
-</a>
-
-<a href="https://fostmp3s.com" target="_self">
-  <div class="NameWrapper">
-    <div class="upeffect">
-      <span class="up up1"></span>
-      <span class="up up2"></span>
-      <span class="up up3"></span>
-      <span class="up up4"></span>
-    </div>
-    <div class="Name" title="Foster Lancaster">
-      Foster Lancaster
-    </div>
-  </div>
-</a>
 
 <footer>
 <a href="http://fostmp3s.com" target="_blank">
 <img class="FooterLink" src="images/Music.png" title="Foster Lancaster" alt="Foster Lancaster">
 </a>
+<a href="https://fostmp3s.com/pw" target="_blank">
+<img class="FooterLink" src="images/Password.png" title="Support Password" alt="Support Password">
+</a>
 <a href="http://fostmp3s.com/merch" target="_blank">
 <img class="FooterLink" src="images/Merch.png" title="Merch" alt="Merch">
 </a>
+<a href="http://x.com/lancasterfoster" target="_blank">
+<img class="FooterLink" src="images/X.png" alt="X">
+</a>
+<a href="http://instagram.com/foster_lancaster" target="_blank">
+<img class="FooterLink" src="images/Instagram.png" title="Instagram" alt="Instagram">
+</a>
+<a href="https://youtube.com/@fosterlancaster" target="_blank">
+<img class="FooterLink" src="images/Youtube.png" title="Youtube" alt="Youtube">
+</a>
+<a href="https://facebook.com/FosterLancasterOfficial" target="_blank">
+<img class="FooterLink" src="images/Facebook.png" title="Facebook" alt="Facebook">
+</a>
 <a href="https://fostmp3s.com/information" target="_blank">
 <img class="FooterLink" src="images/Info.png" title="Information" alt="Information">
-</a>
-<a href="https://fostmp3s.com/pw" target="_blank">
-<img class="FooterLink" src="images/Password.png" title="Support Password" alt="Support Password">
 </a>
 <br>
 <span>

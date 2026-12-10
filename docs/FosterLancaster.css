@@ -38,15 +38,22 @@ header {
   z-index: 3;
 }
 .Name {
+  position: fixed;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
   font-family: 'Times New Roman';
   width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5);
   font-size: 25vw;
   text-align: center;
   color: #ddddb9;
-  position: relative;
-}
-.Name:hover {
-  text-decoration: underline;
+  z-index: 1;
+  animation: Intro linear 2s forwards;
 }
 :focus {
   outline: none;
@@ -78,9 +85,8 @@ footer {
 }
 .FooterLink {
  height: auto;
- width: 7vw;
- min-width: 60px;
- margin: 1vw;
+ width: 10vw;
+ margin: .5vw;
  font-style: italic;
  transition-duration: .2s;
  border-radius: 50%;
@@ -103,4 +109,10 @@ select {
   overflow: hidden;
   z-index: -1;
   opacity: 1;
+}
+
+@keyframes Intro {
+  0% { opacity: 1; display: flex; }
+  90% { opacity: 0; display: flex; }
+  100% { opacity: 0; display: none; } 
 }

@@ -52,6 +52,7 @@ header {
 }
 .Name {
   position: fixed;
+  font-size: 25vw;
   transform: translate(-50%, -50%);
   top: 50%;
   left: 50%;
@@ -62,7 +63,6 @@ header {
   justify-content: center;
   align-items: center;
   background-color: rgba(0, 0, 0, 0.5);
-  font-size: 25vw;
   text-align: center;
   color: #ddddb9;
   z-index: 1;
@@ -84,7 +84,8 @@ font-size: 25px;
 line-height: auto;
 }
 footer {
-  width: 100%;
+  width: calc(100% - 10px);
+  padding: 5px;
   height: auto;
   position: relative;
   background-color: transparent;
@@ -131,6 +132,9 @@ select {
 @media screen and (orientation: landscape) and (max-height: 50vw) {
 .bodybackground {
   background-position: top center;
+}
+.Name {
+  font-size: 50vh;
 }
 }
 

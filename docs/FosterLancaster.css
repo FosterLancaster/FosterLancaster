@@ -62,11 +62,12 @@ header {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: rgba(0, 0, 0, 0.5);
+  background-color: rgba(255, 255, 255, 0.5);
   text-align: center;
-  color: #ddddb9;
+  color: #000000;
   z-index: 1;
   animation: Intro linear 2s forwards;
+  text-decoration: line-through;
 }
 :focus {
   outline: none;

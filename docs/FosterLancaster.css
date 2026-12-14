@@ -28,16 +28,17 @@ body {
 }
 .bodybackground {
   position: fixed;
-  top: 0px;
-  right: 0px;
-  width: 100vw;
-  height: 100dvh;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100lvh;
   background-image: url('images/Background.jpeg');
   background-size: cover;
   background-position: center center;
-  background-attachment: scroll;
   background-repeat: no-repeat;
   z-index: -1;
+  pointer-events: none;
 }
 @font-face {
   font-family: 'FR';

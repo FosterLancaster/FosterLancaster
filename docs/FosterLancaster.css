@@ -25,6 +25,11 @@ body {
   overflow-x: hidden;
   color: #ffffff;
   background-color: #646363;
+  background-image: url('images/Background.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: repeat;
+  background-attachment: scroll;
 }
 .Background {
   top: 0px;

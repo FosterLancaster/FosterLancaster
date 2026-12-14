@@ -80,13 +80,11 @@ line-height: auto;
 footer {
   width: calc(100% - 10px);
   padding: 5px;
-  height: 30px;
   position: relative;
   background-color: transparent;
   font-family: Arial, sans-serif;
   font-size: 13px;
   line-height: 30px;
-  text-align: right;
   text-align: center;
   backdrop-filter: grayscale(100%);
 }

@@ -25,11 +25,6 @@ body {
   overflow-x: hidden;
   color: #ffffff;
   background-color: #646363;
-  background-image: url('images/Background.jpeg');
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
-  background-attachment: scroll;
 }
 .Background {
   top: 0px;
@@ -39,7 +34,7 @@ body {
   width: 100%;
   height: 100dvh;
   position: fixed;
-  background-image: url('images/Background.jpeg');
+  background-image: url('images/Background.jpg');
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -48,13 +43,6 @@ body {
 @font-face {
   font-family: 'FR';
   src: url('Arcade.ttf') format('truetype');
-}
-header {
-  top: 0;
-  left: 0;
-  position: fixed;
-  width: 100%;
-  z-index: 3;
 }
 .Name {
   position: fixed;
@@ -92,12 +80,12 @@ line-height: auto;
 footer {
   width: calc(100% - 10px);
   padding: 5px;
-  height: auto;
+  height: 30px;
   position: relative;
   background-color: transparent;
   font-family: Arial, sans-serif;
   font-size: 13px;
-  line-height: 22px;
+  line-height: 30px;
   text-align: right;
   text-align: center;
   backdrop-filter: grayscale(100%);

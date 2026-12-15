@@ -88,17 +88,17 @@ footer {
   backdrop-filter: grayscale(100%);
 }
 .FooterLink {
+ cursor: pointer;
  height: auto;
- width: calc(10vw - 2px);
+ width: calc(7.5vw - 2px);
  margin: .5vw;
  font-style: italic;
  transition-duration: .2s;
  border-radius: 50%;
- border: solid 1px #000000;
- background-color: #ffffff;
+ filter: drop-shadow(0px 0px 5px #000000);
 }
 .FooterLink:hover {
-  filter: invert(1);
+  opacity: 0.5;
 }
 select { 
   outline: none; 
@@ -122,6 +122,6 @@ select {
 @media screen and (orientation: portrait)
 {
 .FooterLink {
-  width: 20vw;
+  width: 6em;
 }
 }

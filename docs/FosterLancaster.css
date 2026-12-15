@@ -55,9 +55,9 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: rgba(0, 0, 0, 0.5);
+  background-color: rgba(255, 255, 255, 0.5);
   text-align: center;
-  color: #ffffff;
+  color: #000000;
   z-index: 1;
   animation: Intro linear 2s forwards;
 }
@@ -90,7 +90,8 @@ footer {
 .FooterLink {
  cursor: pointer;
  height: auto;
- width: calc(7vw - 2px);
+ padding: 1vw;
+ width: 3vw;
  font-style: italic;
  transition-duration: .2s;
  border-radius: 50%;
@@ -121,6 +122,7 @@ select {
 @media screen and (orientation: portrait)
 {
 .FooterLink {
-  width: 15vw;
+  padding: 3.33vw;
+  width: 10vw;
 }
 }

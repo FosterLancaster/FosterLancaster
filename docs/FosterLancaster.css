@@ -78,12 +78,12 @@ line-height: auto;
 }
 footer {
   width: calc(100% - 20px);
-  padding: 10px;
+  padding: 5px 10px;
   position: relative;
   background-color: transparent;
   font-family: Arial, sans-serif;
   font-size: 12px;
-  line-height: auto;
+  line-height: 15px;
   text-align: center;
   backdrop-filter: grayscale(100%);
 }

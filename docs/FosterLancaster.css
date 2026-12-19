@@ -55,11 +55,11 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: rgba(255, 255, 255, 0.5);
+  background-color: #ffffff;
   text-align: center;
   color: #000000;
   z-index: 1;
-  animation: Intro linear 2s forwards;
+  animation: Intro 1s linear .5s forwards;
 }
 :focus {
   outline: none;

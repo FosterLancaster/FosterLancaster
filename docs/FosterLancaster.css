@@ -40,15 +40,11 @@ body {
   background-attachment: scroll;
 }
 @font-face {
-  font-family: 'FL';
-  src: url('CloisterBlack.ttf') format('truetype');
-}
-@font-face {
   font-family: 'FR';
   src: url('Arcade.ttf') format('truetype');
 }
 .NameScreen {
-  font-family: 'FL';
+  font-family: 'futura';
   position: fixed;
   font-size: 22vw;
   transform: translate(-50%, -50%);
@@ -66,7 +62,7 @@ body {
 }
 .Name {
   color: #000000;
-  filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, .5));
+  -webkit-text-stroke: .5px rgba(203, 203, 203, .6);
 }
 :focus {
   outline: none;

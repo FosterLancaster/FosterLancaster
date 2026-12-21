@@ -1,3 +1,5 @@
 {
-  "PLAYS_PER_6H": 50
+  "PLAYS_PER_6H": 12700,
+  "LIKES_MIN": 100,
+  "LIKES_MAX": 20000
 }

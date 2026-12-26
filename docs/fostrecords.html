@@ -42,9 +42,8 @@ body {
 h2 {
   position: absolute;
   text-align: right;
-  bottom: 12svh;
   right: 10px;
-  font-size: 10vw;
+  font-size: 8.5vw;
   color: #ffff00;
   max-width: 80%;
 }
@@ -65,6 +64,16 @@ a:hover {
   }
 footer {
   background-color: #525252;
+  }
+  @media screen and (orientation: portrait) {
+h2 {
+  bottom: 15svh;
+}
+  }
+@media screen and (orientation: landscape) {
+h2 {
+  bottom: 7.5svh;
+}
   }
 </style>
 </head>

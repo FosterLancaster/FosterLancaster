@@ -83,7 +83,7 @@ footer {
   width: calc(100% - 20px);
   padding: 5px 10px;
   position: relative;
-  background-color: rgba(0, 0, 0, .5);
+  background-color: rgba(0, 0, 0, .25);
   font-family: Arial, sans-serif;
   font-size: 12px;
   line-height: 20px;

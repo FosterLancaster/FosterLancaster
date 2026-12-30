@@ -41,7 +41,7 @@ body {
 }
 @font-face {
   font-family: 'FR';
-  src: url('Arcade.ttf') format('truetype');
+  src: url('raidercrusader.ttf') format('truetype');
 }
 .NameScreen {
   font-family: 'futura';

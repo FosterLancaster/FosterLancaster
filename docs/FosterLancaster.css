@@ -93,8 +93,6 @@ footer {
 .FooterLink {
  cursor: pointer;
  height: auto;
- padding: 1vw;
- width: 3vw;
  font-style: italic;
  border-radius: 50%;
  transition-duration: .5s;
@@ -121,10 +119,17 @@ select {
 }
 }
 
+@media screen and (orientation: landscape)
+{
+.FooterLink {
+  padding: 1vw;
+  width: 3vw;
+}
+}
 @media screen and (orientation: portrait)
 {
 .FooterLink {
-  padding: 2vw;
-  width: 3vw;
+  padding: 2.5vw;
+  width: 5vw;
 }
 }

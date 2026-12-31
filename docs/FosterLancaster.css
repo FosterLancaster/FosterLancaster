@@ -81,7 +81,7 @@ line-height: auto;
 }
 footer {
   width: calc(100% - 20px);
-  padding: 5px 10px;
+  padding: 15px 10px;
   position: relative;
   background-color: rgba(0, 0, 0, .25);
   font-family: Arial, sans-serif;
@@ -97,6 +97,7 @@ footer {
  width: 3vw;
  font-style: italic;
  border-radius: 50%;
+ transition-duration: .5s;
 }
 .FooterLink:hover {
   opacity: 0.5;

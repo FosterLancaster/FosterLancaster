@@ -124,7 +124,7 @@ select {
 @media screen and (orientation: portrait)
 {
 .FooterLink {
-  padding: 3vw;
-  width: 5vw;
+  padding: 2vw;
+  width: 3vw;
 }
 }
